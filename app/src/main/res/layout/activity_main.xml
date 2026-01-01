@@ -1,0 +1,274 @@
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- 顶部工具栏 -->
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="?attr/colorPrimary"
+            app:title="批量下载管理器"
+            app:titleTextColor="@android:color/white"
+            app:popupTheme="@style/ThemeOverlay.AppCompat.Light" />
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <!-- 主要内容区域 -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- 控制面板卡片 -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="4dp"
+                app:cardBackgroundColor="@color/card_background"
+                android:layout_marginBottom="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="批量控制"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_primary"
+                        android:layout_marginBottom="12dp"/>
+
+                    <!-- 按钮行1：批量操作 -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="8dp">
+
+                        <Button
+                            android:id="@+id/btnAddBatch"
+                            android:layout_width="0dp"
+                            android:layout_height="48dp"
+                            android:layout_weight="1"
+                            android:text="开始下载"
+                            android:textAllCaps="false"
+                            android:backgroundTint="@color/colorPrimary"
+                            android:textColor="@android:color/white"
+                            android:layout_marginEnd="8dp"
+                            style="@style/Widget.AppCompat.Button.Colored"/>
+
+                        <Button
+                            android:id="@+id/btnCancelAll"
+                            android:layout_width="0dp"
+                            android:layout_height="48dp"
+                            android:layout_weight="1"
+                            android:text="取消下载"
+                            android:textAllCaps="false"
+                            android:backgroundTint="@color/green_500"
+                            android:textColor="@android:color/white"
+                            style="@style/Widget.AppCompat.Button.Colored"/>
+
+                    </LinearLayout>
+
+                    <!-- 按钮行2：暂停操作 -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="8dp">
+
+                        <Button
+                            android:id="@+id/btnPauseAll"
+                            android:layout_width="0dp"
+                            android:layout_height="48dp"
+                            android:layout_weight="1"
+                            android:text="全部暂停"
+                            android:textAllCaps="false"
+                            android:backgroundTint="@color/orange_500"
+                            android:textColor="@android:color/white"
+                            android:layout_marginEnd="8dp"
+                            style="@style/Widget.AppCompat.Button.Colored"/>
+
+                        <Button
+                            android:id="@+id/btnClearAll"
+                            android:layout_width="0dp"
+                            android:layout_height="48dp"
+                            android:layout_weight="1"
+                            android:text="恢复下载"
+                            android:textAllCaps="false"
+                            android:backgroundTint="@color/red_500"
+                            android:textColor="@android:color/white"
+                            style="@style/Widget.AppCompat.Button.Colored"/>
+
+                    </LinearLayout>
+
+                    <!-- 按钮行3：获取下载器状态 -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="8dp">
+
+                        <Button
+                            android:id="@+id/btnGetStatus"
+                            android:layout_width="0dp"
+                            android:layout_height="48dp"
+                            android:layout_weight="1"
+                            android:text="下载状态"
+                            android:textAllCaps="false"
+                            android:backgroundTint="@color/orange_500"
+                            android:textColor="@android:color/white"
+                            android:layout_marginEnd="8dp"
+                            style="@style/Widget.AppCompat.Button.Colored"/>
+
+                        <Button
+                            android:id="@+id/btnGetSuccessCount"
+                            android:layout_width="0dp"
+                            android:layout_height="48dp"
+                            android:layout_weight="1"
+                            android:text="成功个数"
+                            android:textAllCaps="false"
+                            android:backgroundTint="@color/red_500"
+                            android:textColor="@android:color/white"
+                            style="@style/Widget.AppCompat.Button.Colored"/>
+
+                    </LinearLayout>
+                    <!-- 按钮行4：获取下载任务信息 -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="8dp">
+
+                        <Button
+                            android:id="@+id/btnGetSuccessOriginName"
+                            android:layout_width="0dp"
+                            android:layout_height="48dp"
+                            android:layout_weight="1"
+                            android:text="成功任务"
+                            android:textAllCaps="false"
+                            android:backgroundTint="@color/orange_500"
+                            android:textColor="@android:color/white"
+                            android:layout_marginEnd="8dp"
+                            style="@style/Widget.AppCompat.Button.Colored"/>
+
+                        <Button
+                            android:id="@+id/btnGetFailTask"
+                            android:layout_width="0dp"
+                            android:layout_height="48dp"
+                            android:layout_weight="1"
+                            android:text="失败任务"
+                            android:textAllCaps="false"
+                            android:backgroundTint="@color/red_500"
+                            android:textColor="@android:color/white"
+                            style="@style/Widget.AppCompat.Button.Colored"/>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+
+            <!-- 日志输出区域标题 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="8dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="实时日志"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_primary"/>
+
+                <TextView
+                    android:id="@+id/tvDownloadCount"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="已下载 1 / 1000 "
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/blue_500"/>
+
+                <Button
+                    android:id="@+id/btnClearLog"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="清空日志"
+                    android:textSize="12sp"
+                    android:textAllCaps="false"
+                    android:backgroundTint="@android:color/transparent"
+                    android:textColor="@color/colorPrimary"/>
+
+            </LinearLayout>
+
+            <!-- 日志输出卡片 -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="300dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="2dp"
+                app:cardBackgroundColor="@android:color/white">
+
+                <androidx.core.widget.NestedScrollView
+                    android:id="@+id/logScroll"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:fillViewport="true">
+
+                    <TextView
+                        android:id="@+id/logView"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:padding="12dp"
+                        android:text="日志输出区域\n"
+                        android:textSize="12sp"
+                        android:textColor="@color/text_primary"
+                        android:fontFamily="monospace"
+                        android:lineSpacingExtra="2dp"/>
+
+                </androidx.core.widget.NestedScrollView>
+
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- 悬浮按钮 -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabAddSingle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="16dp"
+        android:src="@android:drawable/ic_input_add"
+        app:backgroundTint="@color/colorPrimary"
+        app:elevation="8dp"
+        app:fabSize="normal"/>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

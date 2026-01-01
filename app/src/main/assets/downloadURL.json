@@ -1,0 +1,36 @@
+{
+  "downloadUrl": "http://maven-local.sl916.com:8081/repository/pjm-res-lib/50001",
+  "downloadUrlBak": "http://maven-local.sl916.com:8081/repository/pjm-res-lib/50001",
+  "res": [
+    {
+      "MD5": "ea1b69e7fec186fb59d7be63766f36ba",
+      "name": "Android/00d8b742c3ed045afffb3f374f8e3e07/bundles/000e8793998796d4bfc67d6cb5f3700d.dat",
+      "org_fileName": "bundles/d19d355ae21d5def67775b8a54751c8c.dat",
+      "filePath": "/var/mobile/Containers/Data/Application/99AFCAF2-4CD2-44B8-8142-022230B99EF5/Documents/ResLib/iOS/bundles/d19d355ae21d5def67775b8a54751c8c.dat"
+    },
+    {
+      "MD5": "835c6cd743a7750f8da135de5dadf067",
+      "name": "Android/00d8b742c3ed045afffb3f374f8e3e07/bundles/052c8793ce22359b33c28450e2a24074.dat",
+      "org_fileName": "bundles/d1a069d411e4b830c7b8a0fd80f53cc4.dat",
+      "filePath": "/var/mobile/Containers/Data/Application/99AFCAF2-4CD2-44B8-8142-022230B99EF5/Documents/ResLib/iOS/bundles/d1a069d411e4b830c7b8a0fd80f53cc4.dat"
+    },
+    {
+      "MD5": "dc4984b726815b028de817575cad07f0",
+      "name": "Android/00d8b742c3ed045afffb3f374f8e3e07/bundles/0ce3fa56f80e2910aad1b330b93d155d.dat",
+      "org_fileName": "bundles/d1a06f31efcb01d9e683c25258fe1736.dat",
+      "filePath": "/var/mobile/Containers/Data/Application/99AFCAF2-4CD2-44B8-8142-022230B99EF5/Documents/ResLib/iOS/bundles/d1a06f31efcb01d9e683c25258fe1736.dat"
+    },
+    {
+      "MD5": "68544733425c6c33840eff321ff543e9",
+      "name": "Android/00d8b742c3ed045afffb3f374f8e3e07/bundles/0ec77a9dee444b378d5afbe18bd2f076.dat",
+      "org_fileName": "bundles/d1a80273967abcc4e3cf581b7992fa17.dat",
+      "filePath": "/var/mobile/Containers/Data/Application/99AFCAF2-4CD2-44B8-8142-022230B99EF5/Documents/ResLib/iOS/bundles/d1a80273967abcc4e3cf581b7992fa17.dat"
+    },
+    {
+      "MD5": "c74e15fd0b5fc643a476182ecf29fce8",
+      "name": "Android/00d8b742c3ed045afffb3f374f8e3e07/bundles/3a090719c17e7108b6939b34d1205c36.dat",
+      "org_fileName": "bundles/d1a80273967abcc4e3cf581b7992fa17.dat",
+      "filePath": "/var/mobile/Containers/Data/Application/99AFCAF2-4CD2-44B8-8142-022230B99EF5/Documents/ResLib/iOS/bundles/d1a80273967abcc4e3cf581b7992fa17.dat"
+    }
+  ]
+}
